@@ -15,7 +15,9 @@ Open documentation, market guides, structured datasets, and checklists for adver
 | [munavisibility.uz](https://munavisibility.uz/) | B2B SEO, AEO & GEO (AI search visibility) | B2B companies building organic & AI search presence |
 | [bestadagencies.uz](https://bestadagencies.uz/) | Independent directory of advertising agencies in Uzbekistan | Marketing & procurement teams evaluating agencies |
 
-## Open Knowledge Base
+## Open Knowledge Base & Calculators
+
+- **[uzbekistan-marketing-calculators](https://github.com/Muna-Media/uzbekistan-marketing-calculators)** — Open-source Python calculators & CLI for Telegram/KOL CPM & fraud-risk checks, 15% Open-Book paid media budgets, DOOH LED rotations/OTS, and Uzbekistan VAT/no-VAT agency tender normalization.
 
 - **[uzbekistan-advertising-market-guide](https://github.com/Muna-Media/uzbekistan-advertising-market-guide)** — Practical Markdown + JSON reference covering Uzbekistan advertising formats, OOH specs, influencer campaign vetting, paid media governance, SEO/AEO/GEO checklists, and agency RFP/tender preparation.
 
